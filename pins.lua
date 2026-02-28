@@ -1,0 +1,1 @@
+-- No external pins required beyond those tied to Controls.

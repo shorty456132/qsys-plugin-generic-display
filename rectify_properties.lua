@@ -1,0 +1,2 @@
+-- No property rectification needed for this plugin.
+-- All setup is handled at runtime via Controls.
